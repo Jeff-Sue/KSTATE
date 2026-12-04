@@ -1,0 +1,45 @@
+{
+  "by_role": {
+    "ksc": {
+      "calls": 48,
+      "failed_calls": 0,
+      "total_seconds": 396.974,
+      "mean_seconds": 8.27
+    },
+    "post_policy": {
+      "calls": 50,
+      "failed_calls": 0,
+      "total_seconds": 201.895,
+      "mean_seconds": 4.038
+    },
+    "user_simulator": {
+      "calls": 42,
+      "failed_calls": 0,
+      "total_seconds": 123.16,
+      "mean_seconds": 2.932
+    },
+    "pre_policy": {
+      "calls": 42,
+      "failed_calls": 0,
+      "total_seconds": 247.622,
+      "mean_seconds": 5.896
+    },
+    "retriever": {
+      "calls": 16,
+      "failed_calls": 0,
+      "total_seconds": 0.038,
+      "mean_seconds": 0.002
+    }
+  },
+  "by_model": {
+    "gpt-6.1-sol": {
+      "calls": 182,
+      "failed_calls": 0,
+      "total_seconds": 969.651,
+      "mean_seconds": 5.328
+    }
+  },
+  "model_call_seconds": 969.651,
+  "active_wall_seconds": 210.171,
+  "scope": "Client elapsed time includes internal API retries and waits. Calls from unfinished episodes lost at interruption are not included."
+}

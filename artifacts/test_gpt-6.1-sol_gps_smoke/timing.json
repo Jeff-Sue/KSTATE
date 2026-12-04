@@ -1,0 +1,45 @@
+{
+  "by_role": {
+    "gps_build": {
+      "calls": 8,
+      "failed_calls": 0,
+      "total_seconds": 64.659,
+      "mean_seconds": 8.082
+    },
+    "gps_known": {
+      "calls": 7,
+      "failed_calls": 0,
+      "total_seconds": 16.755,
+      "mean_seconds": 2.394
+    },
+    "user_simulator": {
+      "calls": 7,
+      "failed_calls": 0,
+      "total_seconds": 19.998,
+      "mean_seconds": 2.857
+    },
+    "gps_edge_match": {
+      "calls": 1,
+      "failed_calls": 0,
+      "total_seconds": 2.553,
+      "mean_seconds": 2.553
+    },
+    "gps_answer": {
+      "calls": 2,
+      "failed_calls": 0,
+      "total_seconds": 5.139,
+      "mean_seconds": 2.569
+    }
+  },
+  "by_model": {
+    "gpt-6.1-sol": {
+      "calls": 25,
+      "failed_calls": 0,
+      "total_seconds": 109.104,
+      "mean_seconds": 4.364
+    }
+  },
+  "model_call_seconds": 109.104,
+  "active_wall_seconds": 19.031,
+  "scope": "Client elapsed time includes internal API retries and waits. Calls from unfinished episodes lost at interruption are not included."
+}

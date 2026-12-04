@@ -1,0 +1,21 @@
+{
+  "sources_sha256": {
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_kstate_smoke/predictions.json": "d6ec5702a8110dd76d05ba5a42efcdf80e9c53fc88e0439c020c7173a8050096",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_kstate_smoke/manifest.json": "bebc5c1a8235dbe638871d3ef5217633f081dfd2f0b2ff4f5f5d05cffc4f37b2",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_kstate_smoke/diagnostics.json": "f8072f292fbb3bcbb3b54daf4b1bcafb07691331cd4621fbf3bb2e9199a91a40",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_contentonly_smoke/predictions.json": "24168993bf7db06d2e617f117a1da14fc6ffc593be0412621fe000a472c3bb22",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_contentonly_smoke/manifest.json": "d88e620aab3f3fb794f5f351d3fd5189ab4f9aa0646f5f133559845539acd2ff",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_contentonly_smoke/diagnostics.json": "ef1b2f944c5e453019b75bd30ff94f736e1635ebb2d8b1665e84995505e037cb",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_productagent_smoke/predictions.json": "1b7f195df6b3351b0e055b99e2a0d9e9919730d56c370afa15481a3e03265e44",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_productagent_smoke/manifest.json": "0a3abf7a73f9f1f1d5849d525d20556f7c093dca679e5c57c0e2e510a45e00e7",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_productagent_smoke/diagnostics.json": "5db36465b984625e69ef3117c921c38d2a88783f738721765dcb6c199e9206b7",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_gps_smoke/predictions.json": "6a474649c7b5b2a103b55713450314ecaed99c174c47a278c7ac1cdbf219a740",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_gps_smoke/manifest.json": "51d3a55e7115477f0ca0fac9e1a57d5979e782f27df68b9a2f50543e9b077141",
+    "/Users/garveyhugh/Desktop/\u534e\u4e3aIT\u9879\u76ee/ACL2027_v2/artifacts/test_gpt-6.1-sol_gps_smoke/diagnostics.json": "662dfc34e6c41c8c9ead829bbdf099566a47db02b80bd38ee67bd25d8eff6f6f"
+  },
+  "script_sha256": "6a13577c99b2efbce3207c4334633872752f0ccc7bee02a1c6e327e4a9017809",
+  "carry_forward": "final observed pool and candidate set retained after stopping",
+  "success_curve": "observed trajectory, not rerun budget experiment",
+  "token_scope": "assistant only; initialization and simulator excluded; usage includes reasoning when provider includes it",
+  "currency_cost": "not estimated"
+}

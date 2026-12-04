@@ -1,0 +1,4 @@
+Model/config.local.json
+__pycache__/
+*.pyc
+Datasets/OR-ShARC/data/episode/
