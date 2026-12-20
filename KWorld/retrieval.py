@@ -10,7 +10,19 @@ import re
 
 
 KS = (1, 3, 5, 10, 20)
+DEFAULT_NEGATIVE_WEIGHT = 0.05
 
+
+def filter_negative_terms(query, negative_slots=None):
+    """Report all scored negative terms, preserving the v5 scoring behavior.
+
+    Query overlap is reported, not removed. No word-family or stopword filtering.
+    """
+    positive = set(tokenize(query))
+    proposed = {word for item in negative_slots or [] for word in tokenize(item['text'])}
+    return {'version': 'all_proposed_terms_v1',
+            'retained_terms': sorted(proposed), 'dropped_terms': {},
+            'query_overlap_terms': sorted(proposed & positive)}
 
 def load_json(path):
     text = path.read_text(encoding='utf-8')
@@ -25,7 +37,7 @@ def tokenize(text):
 
 
 class BM25:
-    def __init__(self, documents, k1=1.5, b=0.75, negative_weight=0.5):
+    def __init__(self, documents, k1=1.5, b=0.75, negative_weight=DEFAULT_NEGATIVE_WEIGHT):
         if negative_weight < 0:
             raise ValueError("negative_weight cannot be negative")
         self.negative_weight = negative_weight
@@ -51,11 +63,8 @@ class BM25:
             for index, weight in self.postings.get(term, ()):
                 scores[index] += self.idf[term] * weight
         positive = list(scores)
-        positive_terms = set(tokenize(query))
-        negative_terms = set()
-        for item in negative_slots or []:
-            negative_terms.update(tokenize(item['text']))
-        for term in sorted(negative_terms - positive_terms):
+        negative_terms = filter_negative_terms(query, negative_slots)['retained_terms']
+        for term in negative_terms:
             for index, weight in self.postings.get(term, ()):
                 scores[index] -= self.negative_weight * self.idf[term] * weight
         ranked = sorted((i for i in range(len(scores)) if positive[i] > 0), key=lambda i: (-scores[i], self.ids[i]))[:k]

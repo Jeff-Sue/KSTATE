@@ -2,6 +2,7 @@ from Baseline.ProductAgent.productagent import CATEGORY_ANALYSIS, QUERY_GENERATI
 from Baseline.ContentOnly.contentonly import PRE_POLICY as CONTENT_PRE, CASE_MATCH, POST_POLICY as CONTENT_POST
 from Baseline.GPS.gps import BUILD as GPS_BUILD, KNOWN as GPS_KNOWN, MATCH as GPS_MATCH
 from KState.kstate import PRE_POLICY, KSC, POST_POLICY, KSC_BUILD, KSC_MAP
+from KWorld.retrieval import filter_negative_terms
 """Per-episode traces; no shared mutable logs or request credentials."""
 from copy import deepcopy
 import json
@@ -47,6 +48,12 @@ class TraceLLM:
             stage = {GPS_BUILD:'gps_build', GPS_KNOWN:'gps_known', GPS_MATCH:'gps_edge_match'}.get(prompt, stage)
             if stage == 'agent' and isinstance(inputs, dict) and 'conclusion' in inputs and 'traversal' in inputs:
                 stage = 'gps_answer'
+        # Route only the explicitly registered three-model evaluation.
+        if stage in ('pre_policy', 'post_policy') and getattr(self.config, 'model', None) == 'pre_policy-sft-merged':
+            alias = stage + '-sft-merged'
+            if alias not in self.config.local_models:
+                raise ValueError(f'Missing local policy: {alias}')
+            kwargs.setdefault('model', alias)
         entry = {'stage': stage, 'status': 'running', 'prompt': prompt,
                  'input': deepcopy(inputs),
                  'model': kwargs.get('model') or getattr(self.config, 'model', None)}
@@ -80,6 +87,7 @@ class TraceRetriever:
 
     def retrieve(self, query, k, negative_slots=None):
         entry = {'stage': 'retriever', 'status': 'running', 'input': {'query': query, 'k': k, 'negative_slots': negative_slots or []}}
+        entry['negative_filter'] = filter_negative_terms(query, negative_slots)
         self.trace.append(entry)
         start = time.perf_counter()
         try:

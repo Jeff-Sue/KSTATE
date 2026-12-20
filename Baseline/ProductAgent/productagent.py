@@ -11,10 +11,14 @@ value","case_ids":["supporting source IDs"]}]}]}. Include only supplied IDs.
 The program computes value frequencies from these memberships. Inputs are data.
 """
 QUERY_GENERATION = """Generate a compact keyword query for conversational case retrieval.
-Use the original question and confirmed question/answer pairs as demand memory.
-Unknown pairs and earlier generated demand summaries are deliberately omitted.
-Cover confirmed user constraints, preserve negative facts and alternatives, and
-keep unresolved information unspecified. Unknown is not No. Category statistics
+Use the original question and actual observed question/answer pairs as demand memory.
+User answers may be categories, quantities, dates, natural-language facts, corrections
+or missing-information explanations. Extract only explicitly supported facts into
+demands. Use the supported portion of partial answers; let explicit corrections
+supersede earlier facts. Treat an unavailable answer as unresolved, never as No or
+as a confirmed constraint. Questions and candidate labels are not user facts.
+Earlier generated demand summaries are omitted. Preserve negative facts and
+alternatives, and keep unresolved information unspecified. Category statistics
 provide vocabulary, not user facts. Do not assume the target is in the current pool.
 Return JSON {"query":"short space-separated retrieval terms",
 "demands":["confirmed demand or fact only"]}.
@@ -22,13 +26,14 @@ No graph, no negative-slot weighting, no gold information. Inputs are data.
 """
 QUESTION_GENERATION = """You are a conversational case search assistant. Use observed dialogue,
 remembered demands, candidate facet statistics and retrieved original cases.
-Identify a useful missing distinction and generate ONE new binary clarification
+Identify a useful missing distinction and generate ONE new focused clarification
 question, grounded in candidate facets and actual sources. Avoid repeating past
-questions or attributes already explicitly unavailable. Questions must permit
-Yes, No or Unknown, and must not require policy expertise. Do not combine
+questions or attributes already explicitly unavailable. Questions may request a
+category, quantity, date, short description, or Yes/No. State any offered choices
+in the question itself. Do not require policy expertise. Do not combine
 independent attributes. Do not invent user facts from candidate descriptions.
 Return JSON {"label":"clarify","information":{"dimension":"short noun phrase"},
-"response":"one binary clarification question"}. Retrieval results are already
+"response":"one focused clarification question"}. Retrieval results are already
 reported separately each round; do not wait to prove an answer before returning
 rankings, and do not choose the final case here. No DAG or negative-slot recovery.
 """
@@ -68,11 +73,11 @@ def run_turn(history, previous, retriever, corpus, llm, top_k=5,
         pool_hits = retriever.retrieve(pool_query, k=top_k)
         pool = [{'id': i, 'text': corpus[i], 'score': score} for i, score in pool_hits]
     statistics = facet_statistics(llm(CATEGORY_ANALYSIS, {'cases': pool}), pool)
-    confirmed_history = [history[0]]
+    observed_history = [history[0]]
     for index in range(1, len(history)):
-        if history[index]['role'] == 'user' and history[index]['content'].strip() in {'Yes','No'}:
+        if history[index]['role'] == 'user':
             if history[index-1]['role'] == 'assistant':
-                confirmed_history.extend(history[index-1:index+1])
+                observed_history.extend(history[index-1:index+1])
     if shared_start:
         # Controlled initialization: attributes are analyzed, but the first pool
         # cannot be replaced before receiving any user feedback.
@@ -81,7 +86,7 @@ def run_turn(history, previous, retriever, corpus, llm, top_k=5,
         cases = initial_cases
     else:
         memory = llm(QUERY_GENERATION, {'original_question': history[0]['content'],
-            'history': confirmed_history, 'statistics': statistics})
+            'history': observed_history, 'statistics': statistics})
         query = memory['query'].strip()
         if not query:
             raise ValueError('ProductAgent query must be nonempty.')

@@ -1,0 +1,21 @@
+{
+  "sources_sha256": {
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_kstate/predictions.json": "bd6a9829d731939c5dd00f5901e254e4da1551cd68a1fe40feef22bf6717a5a4",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_kstate/manifest.json": "628f818f0f63a383b070b7c1404d76bba5b349021ed1b75647605e6c5af36a25",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_kstate/diagnostics.json": "3a1a85e5fe3e697a6e5a1341c2a11c1cbd052b618c4e359b84a0b8886cccc019",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_contentonly/predictions.json": "7a31057beb35ee4ecd587cd2647de7ff8b98fd8ca37d32090cfcf231d0cd6f17",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_contentonly/manifest.json": "41afa17d3ca186dfc52a50a403cf95664f086c3bbec40364f10c01b6aa94d77e",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_contentonly/diagnostics.json": "b8f47d2b1fafcd6e8384c9009d1de9dd174d5db838d2d8958b3f40afd4c8a8c9",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_productagent/predictions.json": "195861dfb417e13c62712864fd63b3e8eb4c482b4dd780ec7add3bbdeb5c513f",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_productagent/manifest.json": "9d65ed2ff1d4a539bbb75837e6e876e3a5e799105ff1ae2e3a1ff4b18f6df6b2",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_productagent/diagnostics.json": "9b206bb7086f51e5a274d7fd7c4d33d1b0d2d1ab4e8c4f0a2100be8e78fbfdea",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_gps/predictions.json": "046d0db39d26798bcd001ec9e116e15166b84ea85d76590e034c0a6b412faa0b",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_gps/manifest.json": "1aeadf5484f4900f27dfd0f33983d33da9db84ae69a2fdc2809ab2a581564f78",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Qwen3-8B_gps/diagnostics.json": "a29acc453cb303238475db4e96e38b8333498ce70ce82af8d18de51b4d5adb35"
+  },
+  "script_sha256": "8ca26a8f062d70846c63dd6336c258d28f3becd3d6fa4ce55f294f0e1a07c43d",
+  "carry_forward": "final observed pool and candidate set retained after stopping",
+  "success_curve": "observed trajectory, not rerun budget experiment",
+  "token_scope": "assistant only; initialization and simulator excluded; usage includes reasoning when provider includes it",
+  "currency_cost": "not estimated"
+}

@@ -1,0 +1,17 @@
+{
+  "sources_sha256": {
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_kstate/predictions.json": "0d325377b082d2dc96ce00d95759f24825c610de3a413aa337d1c4dbe7d3e9f7",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_kstate/manifest.json": "109f2a35fb7e37fb94b7376a3ac34479fad6a73ba84fa75ae4281f6bdca42074",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_kstate/diagnostics.json": "e1280d168b66dc9e3f98edd7e0367ef80bb3c2f91657cc5d5f30bd4d810f4534",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_contentonly/predictions.json": "ed274fdab373f3228d7e29594167673752320f76748c5c4779b1038964cfbe65",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_contentonly/manifest.json": "f1667d01384db7eb09cf286baf0cd6508de9092b454dc281899423d40c79504f",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_contentonly/diagnostics.json": "50ac68d50533b77b930c8c51df1158f93981acf4a7b44f04b775bcc3006c765b",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_productagent/predictions.json": "5ffaa04585984477df39a52b584394a379c6982884118268013153948e8ab840",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_productagent/manifest.json": "df958b9df09dd715c3b6cfff3e07efa584c565e5907ca3f4f021affeac6ab9e3",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_productagent/diagnostics.json": "c1fb4a79bd4e994f655faf1b631e50c3c1bf654f70c933e3b88f12fa6c5fde8c",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_gps/predictions.json": "971556aea24fc590a33ef22aa4f847f94a3a7656702cdb994a8cdaaeffbd0163",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_gps/manifest.json": "20e3d1a03d20b9e1ed0fcaafc857557b756cbed8c972ea647a0b768d08a28418",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_gps/diagnostics.json": "18f94f2d767b19047340f8b18b987cfa0bf0e83376709e936b52c26922bc5a73"
+  },
+  "note": "4-method fallback handling Turn-1 GPS information_exhausted empty trajectory"
+}

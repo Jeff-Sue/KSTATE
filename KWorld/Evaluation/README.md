@@ -5,11 +5,11 @@
 ```bash
 python -m pip install matplotlib
 python KWorld/Evaluation/analyze.py \
-  --runs artifacts/test_gpt-6.1-sol_kstate_smoke \
-         artifacts/test_gpt-6.1-sol_contentonly_smoke \
-         artifacts/test_gpt-6.1-sol_productagent_smoke \
+  --runs artifacts/test_gpt-6.1-sol_kstate_text_v1 \
+         artifacts/test_gpt-6.1-sol_contentonly_text_v1 \
+         artifacts/test_gpt-6.1-sol_productagent_text_v1 \
          artifacts/test_gpt-6.1-sol_gps_smoke \
-  --output-dir KWorld/Evaluation/results/gpt-6.1-sol
+  --output-dir KWorld/Evaluation/results/gpt-6.1-sol_text_v1
 ```
 
 只导出表格时追加 `--no-plots`。其他模型分别执行，替换四个输入目录和输出目录。
@@ -24,3 +24,5 @@ python KWorld/Evaluation/analyze.py \
 - `analysis_manifest.json`：来源哈希和统计约定。
 
 终止后沿用最后状态绘制检索和候选曲线；使用 `curves.csv` 的 `observed` 区分实际观察和沿用。恢复率零分母留空。运行前检查四组已经全部完成且协议一致。
+
+评估命令中的 GPS `*_smoke` 目录已使用文本回复协议；其余三个选择 `*_text_v1`。若重新生成 GPS 到 `*_text_v1`，同步替换对应输入路径。目录名不决定协议，以 manifest 和样本中的 `user_reply_protocol` 为准。旧协议记录不能通过修改标签转换为新协议。

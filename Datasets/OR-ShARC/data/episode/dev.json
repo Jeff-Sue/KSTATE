@@ -1,0 +1,1672 @@
+[
+  {
+    "episode_id": "0534bdad481dab7e2aacfee893f0717fead6b378",
+    "question": "Could the adult dependency increase I receive stop?",
+    "scenario": "I'm old enough to get my pension, but my wife isn't. She is ten years younger than me. I am a man receiving an adult dependency increase for my wife, and I want to know whether it could stop.",
+    "clarification_steps": [
+      {
+        "question": "Are you a man claiming an increase for your wife?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Has your wife reached state pension age?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you a man claiming an increase for your wife?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "465",
+    "evidence": [
+      {
+        "follow_up_question": "Has your wife reached state pension age?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "acd86eb69dcbb1ca3a6c14418d8ee76be5d69126",
+    "source_ids": [
+      "0534bdad481dab7e2aacfee893f0717fead6b378"
+    ],
+    "original_scenario": "I'm old enough to get my pension, but my wife isn't.  She is ten years younger than me.",
+    "profile_assessment": "The history confirms that I am a man claiming the increase for my wife and does not contradict the scenario."
+  },
+  {
+    "episode_id": "368a919c4f0e0f971e17aaaf9031944938ad7db6",
+    "question": "Is my child eligible for VA-financed health care?",
+    "scenario": "I am a 61-year-old woman who served in Vietnam. My child has no birth defects and is perfectly healthy. I want to know whether my child is eligible for VA-financed health care.",
+    "clarification_steps": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "Yes"
+      },
+      {
+        "question": "does your child have a birth defect?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [],
+    "response": "No",
+    "golden_id": "587",
+    "evidence": [
+      {
+        "follow_up_question": "Are you a female Vietnam Veteran?",
+        "follow_up_answer": "Yes"
+      },
+      {
+        "follow_up_question": "does your child have a birth defect?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "95222ed436cbf83e71c65f1021aee2a7e7211313",
+    "source_ids": [
+      "368a919c4f0e0f971e17aaaf9031944938ad7db6"
+    ],
+    "original_scenario": "I am a 61 year old woman who served in Vietnam. My child does not have any birth defects and is perfectly healthy.",
+    "profile_assessment": "The scenario contains no contradictory facts, and there are no recorded history answers."
+  },
+  {
+    "episode_id": "570be2e25563f11a5a4695736d6de14aef0653c1",
+    "question": "Can I apply for Council Tax Reduction?",
+    "scenario": "I want to know if I can apply for Council Tax Reduction. I am not on a low income or receiving benefits, and I am not currently getting any kind of low-income benefits.",
+    "clarification_steps": [
+      {
+        "question": "Are you on a low income or benefits?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you on a low income or benefits?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "635",
+    "evidence": [],
+    "tree_id": "7d6c8794f19c39ca2d6e0275dd8e6b86b9d42881",
+    "source_ids": [
+      "570be2e25563f11a5a4695736d6de14aef0653c1"
+    ],
+    "original_scenario": "I'm not currently getting any kind of low income benefits",
+    "profile_assessment": "The history answer denies both being on a low income and receiving benefits, which is consistent with the scenario."
+  },
+  {
+    "episode_id": "7a8d0e15a6e3f880916854daff1b44d87ebcecba",
+    "question": "Do I qualify for this loan as a homeowner or renter?",
+    "scenario": "We are located along the coast. I want to rebuild to make it stronger, even though we weren't in a disaster-declared county. I want to know whether I qualify for this loan as a homeowner or renter.",
+    "clarification_steps": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "No"
+      },
+      {
+        "question": "Did you sustain physical damage?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [],
+    "response": "No",
+    "golden_id": "615",
+    "evidence": [
+      {
+        "follow_up_question": "Are you located in a disaster declared county?",
+        "follow_up_answer": "No"
+      },
+      {
+        "follow_up_question": "Did you sustain physical damage?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+    "source_ids": [
+      "7a8d0e15a6e3f880916854daff1b44d87ebcecba"
+    ],
+    "original_scenario": "We are located along the coast.  I want to rebuild to make it stronger even though we weren't in a disaster declared county.",
+    "profile_assessment": "There are no reference answers or conflicting facts in the scenario."
+  },
+  {
+    "episode_id": "ca9483be805cc9226de9692ee17bc01b1599940a",
+    "question": "Do I qualify for this loan as a homeowner or renter?",
+    "scenario": "I live in Georgia in a disaster-declared county. We had a really bad storm, and my residence sustained physical damage. The garage fell on my car. I am 20 years old, need to get to school and work, and need a new car. I want to know whether I qualify for this loan as a homeowner or renter.",
+    "clarification_steps": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "615",
+    "evidence": [],
+    "tree_id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+    "source_ids": [
+      "ca9483be805cc9226de9692ee17bc01b1599940a"
+    ],
+    "original_scenario": "I live in Georgia.  We had a real bad storm.  My home was damaged and the garage fell on my car.  I'm 20 right now and I need to get to school and work.  I need to get a new car.",
+    "profile_assessment": "The history answers are consistent with the scenario and add that I live in a disaster-declared county."
+  },
+  {
+    "episode_id": "46070701ffa320b26fb3ee46fe8398f89eecc3ce",
+    "question": "Can I charge VAT?",
+    "scenario": "I own a business that is not registered for VAT. I want to know whether I can charge VAT.",
+    "clarification_steps": [
+      {
+        "question": "Is your business registered for VAT?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Is your business registered for VAT?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "129",
+    "evidence": [],
+    "tree_id": "288c3616389e3429814ca30c2f56fe10fe84883c",
+    "source_ids": [
+      "46070701ffa320b26fb3ee46fe8398f89eecc3ce"
+    ],
+    "original_scenario": "The business I own is not registered for VAT",
+    "profile_assessment": "The scenario and reference answer consistently state that the business is not registered for VAT."
+  },
+  {
+    "episode_id": "53e94b89cbf5fb1a48c460d73642c7a0a5b58f6d",
+    "question": "Can I get urgent authorisation online?",
+    "scenario": "I am a 47-year-old man from the United States. I am not an intermediary organisation. I want to know whether I can get urgent authorisation online.",
+    "clarification_steps": [
+      {
+        "question": "Are you an intermediary organisation?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you an intermediary organisation?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "616",
+    "evidence": [],
+    "tree_id": "431941c0ec688baea67e3b36ac0a0ba78b338628",
+    "source_ids": [
+      "53e94b89cbf5fb1a48c460d73642c7a0a5b58f6d"
+    ],
+    "original_scenario": "I am a 47 year old man from the United States. Unfortunately, I am not an intermediary organisation.",
+    "profile_assessment": "The history confirms the scenario's statement that I am not an intermediary organisation; there are no contradictions."
+  },
+  {
+    "episode_id": "6a14d7fab9b798a12c0eda74161ba5717b1f9221",
+    "question": "Do I need a certificate or to follow special rules to export this product?",
+    "scenario": "I'd like to export some sugar to America, and I want to know whether I need a certificate or must follow special rules.",
+    "clarification_steps": [
+      {
+        "question": "Are you exporting sugar?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Are you exporting outside the EU?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you exporting sugar?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "388",
+    "evidence": [
+      {
+        "follow_up_question": "Are you exporting outside the EU?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "a433e06346ed0d8ee31ca277770e631287742228",
+    "source_ids": [
+      "6a14d7fab9b798a12c0eda74161ba5717b1f9221"
+    ],
+    "original_scenario": "I'd like to send some sugar to America",
+    "profile_assessment": "The history confirms that the product being exported is sugar, consistent with the scenario."
+  },
+  {
+    "episode_id": "98e9fd01c18ac98a15d564c1ccd82f7190443164",
+    "question": "Can I claim extra MBS items?",
+    "scenario": "I want to know whether I can claim extra MBS items. I am providing a bulk billed service to my patient, and my credit history is horrible.",
+    "clarification_steps": [
+      {
+        "question": "Are you providing a bulk billed service to a patient?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you providing a bulk billed service to a patient?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "458",
+    "evidence": [],
+    "tree_id": "39aa33d6cd9e3d01a07cb197f3f3c1a5e7b4b760",
+    "source_ids": [
+      "98e9fd01c18ac98a15d564c1ccd82f7190443164"
+    ],
+    "original_scenario": "I have questions about MBS items. My patient is receiving a bulk billed service from me, but my credit history is horrible.",
+    "profile_assessment": "The reference answer confirms the bulk billed service described in the scenario; there are no contradictions."
+  },
+  {
+    "episode_id": "52876d85c39dc0ce1f5d2f1005fac9c7962c9729",
+    "question": "Is this item eligible for the zero rate?",
+    "scenario": "I want to know whether meat thermometers are eligible for the zero rate. The item is not medical, veterinary and scientific equipment, an ambulance, goods for disabled people, or motor vehicles for medical use.",
+    "clarification_steps": [
+      {
+        "question": "Is the item medical, veterinary and scientific equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item an ambulance?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item goods for disabled people?",
+        "answer": "No"
+      },
+      {
+        "question": "is it motor vehicles for medical use?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Is the item medical, veterinary and scientific equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item an ambulance?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item goods for disabled people?",
+        "answer": "No"
+      },
+      {
+        "question": "is it motor vehicles for medical use?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "586",
+    "evidence": [],
+    "tree_id": "1fd4dc9bc9c71abd49429b9fd3daa9a0ae05c9b8",
+    "source_ids": [
+      "52876d85c39dc0ce1f5d2f1005fac9c7962c9729"
+    ],
+    "original_scenario": "I am curious about item eligibility. The item in question is meat thermometers.",
+    "profile_assessment": "The reference answers are mutually consistent and do not contradict the scenario."
+  },
+  {
+    "episode_id": "fcf02e7b63371fb86e64fa561f0ab4511f92ee21",
+    "question": "Can I ask for mandatory reconsideration for this benefit?",
+    "scenario": "I want to know whether I can ask for mandatory reconsideration for Vaccine Damage Payment. The benefit is not Universal Credit.",
+    "clarification_steps": [
+      {
+        "question": "Is it for a universal credit?",
+        "answer": "No"
+      },
+      {
+        "question": "Is it for Vaccine Damage Payment?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Is it for a universal credit?",
+        "answer": "No"
+      },
+      {
+        "question": "Is it for Vaccine Damage Payment?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "253",
+    "evidence": [],
+    "tree_id": "2de01e14cde8aebda9152ec61ee3e48d673eba6e",
+    "source_ids": [
+      "fcf02e7b63371fb86e64fa561f0ab4511f92ee21"
+    ],
+    "original_scenario": "This benefit will not be for universal credit.",
+    "profile_assessment": "The history identifies the benefit as Vaccine Damage Payment and confirms the scenario's statement that it is not Universal Credit."
+  },
+  {
+    "episode_id": "03cc7e9e21026b40511f10017052ee808a0f4f01",
+    "question": "Can I increase my basic State Pension?",
+    "scenario": "I want to know whether I can increase my basic State Pension. I do not need to receive more than the full amount.",
+    "clarification_steps": [
+      {
+        "question": "Do you need to receive more than the full amount?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Do you need to receive more than the full amount?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "412",
+    "evidence": [],
+    "tree_id": "306d73fe635fadea59a54c506d50fd1aff63904a",
+    "source_ids": [
+      "03cc7e9e21026b40511f10017052ee808a0f4f01"
+    ],
+    "original_scenario": "I won't be needing to get more than the full amount",
+    "profile_assessment": "The scenario and reference answer agree that I do not need more than the full amount."
+  },
+  {
+    "episode_id": "8d6ac45b9a77750ec84abe6b002ae3df91f9fddd",
+    "question": "Can I travel back to the United States without applying for a visa?",
+    "scenario": "I want to know whether I can travel back to the United States without applying for a visa. I do not have an advance parole document.",
+    "clarification_steps": [
+      {
+        "question": "Do you have an advance parole document?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Do you have an advance parole document?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "605",
+    "evidence": [],
+    "tree_id": "007882a2e9e87bb82534159e5392b1551adb8a78",
+    "source_ids": [
+      "8d6ac45b9a77750ec84abe6b002ae3df91f9fddd"
+    ],
+    "original_scenario": "I dont have an advance parole document.",
+    "profile_assessment": "The history confirms the scenario's statement that I do not have an advance parole document; there is no contradiction."
+  },
+  {
+    "episode_id": "f254e23343dfbf88158a2c150cae535e55414e60",
+    "question": "Can I use the loan for this expense?",
+    "scenario": "I am curious about loans and want to know whether I can use a loan to upgrade my home through minor real estate repairs. The loan will not be used for normal operating expenses, machinery and equipment, or refinancing debt.",
+    "clarification_steps": [
+      {
+        "question": "Will the loan be used for normal operating expenses?",
+        "answer": "No"
+      },
+      {
+        "question": "Will it be used for machinery and equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Will it be used to refinance debt?",
+        "answer": "No"
+      },
+      {
+        "question": "Will it be used for minor real estate repairs?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Will the loan be used for normal operating expenses?",
+        "answer": "No"
+      },
+      {
+        "question": "Will it be used for machinery and equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Will it be used to refinance debt?",
+        "answer": "No"
+      },
+      {
+        "question": "Will it be used for minor real estate repairs?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "48",
+    "evidence": [],
+    "tree_id": "c75c2d16432dd86a00c9347008c5f27f8736eb1c",
+    "source_ids": [
+      "f254e23343dfbf88158a2c150cae535e55414e60"
+    ],
+    "original_scenario": "I am curious about loans. The loan will be used to upgrade my home.",
+    "profile_assessment": "The home upgrade and minor real estate repairs are compatible, and the excluded uses do not conflict with either."
+  },
+  {
+    "episode_id": "cc7936eb5a220db17d5878f114407e62404d7a56",
+    "question": "Can I get Statutory Maternity Leave?",
+    "scenario": "I want to know whether I can get Statutory Maternity Leave. I gave birth to a healthy baby boy two months ago. He was born on time and is very healthy.",
+    "clarification_steps": [
+      {
+        "question": "Was your baby born early?",
+        "answer": "No"
+      },
+      {
+        "question": "Was your baby stillborn after the start of your 24th week of pregnancy?",
+        "answer": "No"
+      },
+      {
+        "question": "Did your baby die after being born?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [],
+    "response": "No",
+    "golden_id": "613",
+    "evidence": [
+      {
+        "follow_up_question": "Was your baby born early?",
+        "follow_up_answer": "No"
+      },
+      {
+        "follow_up_question": "Was your baby stillborn after the start of your 24th week of pregnancy?",
+        "follow_up_answer": "No"
+      },
+      {
+        "follow_up_question": "Did your baby die after being born?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "860c8f7cadd849e8d263ecba19f76c4af440b88c",
+    "source_ids": [
+      "cc7936eb5a220db17d5878f114407e62404d7a56"
+    ],
+    "original_scenario": "I gave birth to a healthy baby boy two months ago.  He was born on time and is very healthy.",
+    "profile_assessment": "The scenario contains no contradictions, and there are no history answers to merge."
+  },
+  {
+    "episode_id": "e7e61582b91af4e343e2735e25ff7aad54d1efce",
+    "question": "Am I entitled to the National Minimum Wage?",
+    "scenario": "There is only an ounce of weed here. I am currently in college and will be on a work placement for a year. I want to know whether I am entitled to the National Minimum Wage.",
+    "clarification_steps": [
+      {
+        "question": "Are you a higher and further education student on a work placement up to 1 year?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [],
+    "response": "Yes",
+    "golden_id": "576",
+    "evidence": [
+      {
+        "follow_up_question": "Are you a higher and further education student on a work placement up to 1 year?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "5a6fd8fd662163eea1a59b79e6605113212a05ff",
+    "source_ids": [
+      "e7e61582b91af4e343e2735e25ff7aad54d1efce"
+    ],
+    "original_scenario": "There's only an ounce of weed here.  I'm in college right now and will be in work placement for a year.",
+    "profile_assessment": "The scenario contains no contradictory facts, and no reference history was supplied."
+  },
+  {
+    "episode_id": "1ceb12bfcd77299556db05892362480df8ddb5f7",
+    "question": "Do I qualify for this benefit program?",
+    "scenario": "I want to know whether I qualify for this benefit program. I am the spouse of a Servicemember who is on Active duty or in the Ready Reserve and has full-time SGLI coverage.",
+    "clarification_steps": [
+      {
+        "question": "Are you the spouse or a dependent child of a Servicemember (Active duty or Ready Reserve) who has full-time SGLI coverage?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you the spouse or a dependent child of a Servicemember (Active duty or Ready Reserve) who has full-time SGLI coverage?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "202",
+    "evidence": [],
+    "tree_id": "43d9d887a62a18d715e902d2859920a4732aaeb4",
+    "source_ids": [
+      "1ceb12bfcd77299556db05892362480df8ddb5f7"
+    ],
+    "original_scenario": "I am the spouse of a Servicemember with full-time SGLI coverage.",
+    "profile_assessment": "The history answer is consistent with the scenario; the scenario identifies me as the spouse, while the history preserves Active duty or Ready Reserve as alternatives."
+  },
+  {
+    "episode_id": "ebe1efc178aa3f7222794dbf8d1d63d546c9b328",
+    "question": "Do I need to carry on paying National Insurance?",
+    "scenario": "I am currently abroad in Australia, where I originally went on vacation just for fun. I have since decided to stay because it never rains here, and I have no intention of returning to London or the UK. I fully intend to apply for my pension when the time comes, and I want to know whether I need to carry on paying National Insurance.",
+    "clarification_steps": [
+      {
+        "question": "Are you currently abroad?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Are you planning to come back to the UK?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you going to claim a state pension later?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you currently abroad?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Are you planning to come back to the UK?",
+        "answer": "No"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "345",
+    "evidence": [
+      {
+        "follow_up_question": "Are you going to claim a state pension later?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "ec94d009cc9028364dcc397f862307f57a4a2b22",
+    "source_ids": [
+      "ebe1efc178aa3f7222794dbf8d1d63d546c9b328"
+    ],
+    "original_scenario": "I went on vacation to Australia just for fun but have since decided to stay here because it never rains. Ever. I have no intentions on returning to foggy old London after seeing this desert paradise but, I do fully intend to apply for my pension check when that time comes.",
+    "profile_assessment": "The history confirms that I am abroad and do not plan to return to the UK, consistent with the scenario."
+  },
+  {
+    "episode_id": "dacc831d478ad7b8a93fda8494d68782e03f6daf",
+    "question": "Can I ask for mandatory reconsideration for this benefit?",
+    "scenario": "I want Universal Credit.",
+    "clarification_steps": [
+      {
+        "question": "Is it for a universal credit?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [],
+    "response": "Yes",
+    "golden_id": "253",
+    "evidence": [
+      {
+        "follow_up_question": "Is it for a universal credit?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "2de01e14cde8aebda9152ec61ee3e48d673eba6e",
+    "source_ids": [
+      "dacc831d478ad7b8a93fda8494d68782e03f6daf"
+    ],
+    "original_scenario": "I want a universal credit",
+    "profile_assessment": "The scenario contains no conflicting facts, and there are no history answers to merge."
+  },
+  {
+    "episode_id": "3f6a7c87ed297375d0a996109b92db38a47d85ee",
+    "question": "Can this benefit be reduced or stopped?",
+    "scenario": "I am a 32-year-old man from the United States. I receive income support and have never committed benefit fraud. I want to know whether this benefit can be reduced or stopped.",
+    "clarification_steps": [
+      {
+        "question": "Do you have income support?",
+        "answer": "Yes"
+      },
+      {
+        "question": "have you commited benefit fraud?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Do you have income support?",
+        "answer": "Yes"
+      },
+      {
+        "question": "have you commited benefit fraud?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "97",
+    "evidence": [],
+    "tree_id": "ae4690511e1120ed8eddd0cb95793e0f8291fd3f",
+    "source_ids": [
+      "3f6a7c87ed297375d0a996109b92db38a47d85ee"
+    ],
+    "original_scenario": "I am a 32 year old man from the United States. Fortunately, I do have income support and I have never committed benefit fraud.",
+    "profile_assessment": "The reference answers confirm the scenario's statements about income support and benefit fraud; there are no contradictions."
+  },
+  {
+    "episode_id": "9dcd3708d8f0997d2a41fd65049b999e4154860e",
+    "question": "Can I get Statutory Maternity Leave?",
+    "scenario": "I want to know whether I can get Statutory Maternity Leave. My baby was born at 40 weeks and was not born early. My baby was not stillborn after the start of my 24th week of pregnancy, but died after being born.",
+    "clarification_steps": [
+      {
+        "question": "Was your baby born early?",
+        "answer": "No"
+      },
+      {
+        "question": "Was your baby stillborn after the start of your 24th week of pregnancy?",
+        "answer": "No"
+      },
+      {
+        "question": "Did your baby die after being born?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Was your baby born early?",
+        "answer": "No"
+      },
+      {
+        "question": "Was your baby stillborn after the start of your 24th week of pregnancy?",
+        "answer": "No"
+      },
+      {
+        "question": "Did your baby die after being born?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "613",
+    "evidence": [],
+    "tree_id": "860c8f7cadd849e8d263ecba19f76c4af440b88c",
+    "source_ids": [
+      "9dcd3708d8f0997d2a41fd65049b999e4154860e"
+    ],
+    "original_scenario": "My baby was born at 40 weeks.",
+    "profile_assessment": "The history answers are consistent with each other and with the baby being born at 40 weeks."
+  },
+  {
+    "episode_id": "ca092bfc2aaec484766416da1d968ba10316c3cb",
+    "question": "Can I charge VAT on this?",
+    "scenario": "I am a member of the staff, and I want to know whether I can charge VAT on this.",
+    "clarification_steps": [
+      {
+        "question": "Are you a member of the staff?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [],
+    "response": "Yes",
+    "golden_id": "193",
+    "evidence": [
+      {
+        "follow_up_question": "Are you a member of the staff?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "2a1615ec2e4a784335cbcdb9b84a9324b59f5ab7",
+    "source_ids": [
+      "ca092bfc2aaec484766416da1d968ba10316c3cb"
+    ],
+    "original_scenario": "I am a part of the staff",
+    "profile_assessment": "There are no history answers or conflicting facts."
+  },
+  {
+    "episode_id": "043e7dacc7ed8842fca72639b6206d22088e548b",
+    "question": "Do I qualify for this benefit program?",
+    "scenario": "I want to know whether I qualify for this benefit program. I have not been approved by the FSA without exception. I am not an operator of record with the Farm Service Agency, and no exception has been granted.",
+    "clarification_steps": [
+      {
+        "question": "Are you an operator of record in Farm Service Agency or has an exception been granted?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you an operator of record in Farm Service Agency or has an exception been granted?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "265",
+    "evidence": [],
+    "tree_id": "aeed176c62229fdf13031922c977ab4890073cb2",
+    "source_ids": [
+      "043e7dacc7ed8842fca72639b6206d22088e548b"
+    ],
+    "original_scenario": "I have not been approved by the FSA without exception.",
+    "profile_assessment": "The history establishes neither operator-of-record status nor a granted exception, which does not contradict the scenario."
+  },
+  {
+    "episode_id": "b55a78ceb2e217c9fdfb8e8c72386142b24f64a7",
+    "question": "Can I get Statutory Maternity Leave?",
+    "scenario": "I want to know whether I can get Statutory Maternity Leave. I had my healthy baby about a year and three months ago, and my family and I couldn't be happier. My baby was not born early and was not stillborn after the start of my 24th week of pregnancy.",
+    "clarification_steps": [
+      {
+        "question": "Was your baby born early?",
+        "answer": "No"
+      },
+      {
+        "question": "Was your baby stillborn after the start of your 24th week of pregnancy?",
+        "answer": "No"
+      },
+      {
+        "question": "Did your baby die after being born?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Was your baby born early?",
+        "answer": "No"
+      },
+      {
+        "question": "Was your baby stillborn after the start of your 24th week of pregnancy?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "613",
+    "evidence": [
+      {
+        "follow_up_question": "Did your baby die after being born?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "860c8f7cadd849e8d263ecba19f76c4af440b88c",
+    "source_ids": [
+      "b55a78ceb2e217c9fdfb8e8c72386142b24f64a7"
+    ],
+    "original_scenario": "I had my gorgeous and healthy baby about a year and three months ago now, and my family and I couldn't be happier.",
+    "profile_assessment": "The reference answers are consistent with each other and with the scenario."
+  },
+  {
+    "episode_id": "4830fd68fe6e02ff76ab553958eb4136978b1677",
+    "question": "Is my child eligible for VA-financed health care?",
+    "scenario": "I want to know whether my child is eligible for VA-financed health care. I am the child of a Vietnam Veteran, but I am not a female Vietnam Veteran. I developed normally and do not have a birth defect. I am authorized to provide care for the elderly.",
+    "clarification_steps": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you the child of a Vietnam Veteran?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Do you have a birth defect?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you the child of a Vietnam Veteran?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Do you have a birth defect?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "587",
+    "evidence": [],
+    "tree_id": "95222ed436cbf83e71c65f1021aee2a7e7211313",
+    "source_ids": [
+      "4830fd68fe6e02ff76ab553958eb4136978b1677"
+    ],
+    "original_scenario": "No, developed normally. Yes, I am authorized to provide care for the elderly.",
+    "profile_assessment": "The scenario and reference answers are consistent; they describe different aspects of my background without contradiction."
+  },
+  {
+    "episode_id": "048d18b3257d28fddaf59040018a4b69bae53f6b",
+    "question": "Is my child eligible for VA-financed health care?",
+    "scenario": "I want to know whether my child is eligible for VA-financed health care. My father served in the Vietnam War, and I am the child of a Vietnam Veteran. I am not a female Vietnam Veteran, and I do not have a birth defect. I am not sure what I am entitled to because I did not take the quiz.",
+    "clarification_steps": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you the child of a Vietnam Veteran?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Do you have a birth defect?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you the child of a Vietnam Veteran?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Do you have a birth defect?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "587",
+    "evidence": [],
+    "tree_id": "95222ed436cbf83e71c65f1021aee2a7e7211313",
+    "source_ids": [
+      "048d18b3257d28fddaf59040018a4b69bae53f6b"
+    ],
+    "original_scenario": "My father served in the Vietnam war.  I'm not sure what I'm entitled to because I didn't take the quiz.",
+    "profile_assessment": "The scenario and reference answers are consistent; the answers describe me, not my child."
+  },
+  {
+    "episode_id": "45f09416e87af0e5e3e1461c1e0916f81b35bbd1",
+    "question": "Can I get urgent authorisation online?",
+    "scenario": "We are an intermediary organisation. I have completed all the forms, including the TC689. I want to know whether I can get urgent authorisation online.",
+    "clarification_steps": [
+      {
+        "question": "Are you an intermediary organisation?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Have you  completed TC689?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you an intermediary organisation?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "616",
+    "evidence": [
+      {
+        "follow_up_question": "Have you  completed TC689?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "431941c0ec688baea67e3b36ac0a0ba78b338628",
+    "source_ids": [
+      "45f09416e87af0e5e3e1461c1e0916f81b35bbd1"
+    ],
+    "original_scenario": "We are an intermediary organisation.  I have completed all the forms, including the TC689.",
+    "profile_assessment": "The history confirms the scenario's intermediary organisation status, with no contradictions."
+  },
+  {
+    "episode_id": "c6f54487bbdac3064452d9bc6053b91aa0d99781",
+    "question": "Can I get Statutory Maternity Leave?",
+    "scenario": "I'm a US citizen, and my baby was born prematurely. I want to know whether I can get Statutory Maternity Leave.",
+    "clarification_steps": [
+      {
+        "question": "Was your baby born early?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Was your baby born early?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "613",
+    "evidence": [],
+    "tree_id": "860c8f7cadd849e8d263ecba19f76c4af440b88c",
+    "source_ids": [
+      "c6f54487bbdac3064452d9bc6053b91aa0d99781"
+    ],
+    "original_scenario": "I'm a US citizen.  My baby was born prematurely.",
+    "profile_assessment": "The history confirms the premature birth stated in the scenario, and there are no contradictions."
+  },
+  {
+    "episode_id": "79f0f2977f88064a6b1924e43c01d89988d2141d",
+    "question": "Is my child eligible for VA-financed health care?",
+    "scenario": "I want to know whether my child is eligible for VA-financed health care. My parents chose to open an accounting firm together instead of fighting in a war. When I was old enough, I began working for them, helping customers with accounting issues. All those customers sign forms consenting to our handling their accounting. I am not a female Vietnam Veteran, and I am not the child of a Vietnam Veteran.",
+    "clarification_steps": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you the child of a Vietnam Veteran?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you the child of a Vietnam Veteran?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "587",
+    "evidence": [],
+    "tree_id": "95222ed436cbf83e71c65f1021aee2a7e7211313",
+    "source_ids": [
+      "79f0f2977f88064a6b1924e43c01d89988d2141d"
+    ],
+    "original_scenario": "My parents decided to open an accounting firm together instead of fighting in a war and when I got old enough I began working for them helping customers with their accounting issues, all of which signs forms indicating that we have their consent to do their accounting for them.",
+    "profile_assessment": "The reference answers do not contradict each other or the scenario."
+  },
+  {
+    "episode_id": "9640ed4287a250bfbfb39808e960bd0d6dc4f2e7",
+    "question": "Can I travel back to the United States without applying for a visa?",
+    "scenario": "I want to know whether I can travel back to the United States without applying for a visa. I do not have an advance parole document.",
+    "clarification_steps": [
+      {
+        "question": "Do you have an advance parole document?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [],
+    "response": "No",
+    "golden_id": "605",
+    "evidence": [
+      {
+        "follow_up_question": "Do you have an advance parole document?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "007882a2e9e87bb82534159e5392b1551adb8a78",
+    "source_ids": [
+      "9640ed4287a250bfbfb39808e960bd0d6dc4f2e7"
+    ],
+    "original_scenario": "I dont have an advance parole document.",
+    "profile_assessment": "There are no history answers or conflicting facts."
+  },
+  {
+    "episode_id": "5ffc867b2dd9c3144889340f680ffcd9abd0f109",
+    "question": "Can I ask the Upper Tribunal (Administrative Appeals Chamber) for permission to appeal?",
+    "scenario": "The Social Security and Child Support Tribunal has refused permission to appeal. I want to know whether I can ask the Upper Tribunal (Administrative Appeals Chamber) for permission to appeal.",
+    "clarification_steps": [
+      {
+        "question": "Has the Social Security and Child Support Tribunal refused?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Has the Social Security and Child Support Tribunal refused?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "29",
+    "evidence": [],
+    "tree_id": "710018fef9c14381bdee1a12b61e57c4cc4d4ca9",
+    "source_ids": [
+      "5ffc867b2dd9c3144889340f680ffcd9abd0f109"
+    ],
+    "original_scenario": "",
+    "profile_assessment": "The history establishes a refusal, and there are no scenario facts or other answers that contradict it."
+  },
+  {
+    "episode_id": "cb116927e51686250012293ecd8b3af9cf42118b",
+    "question": "Will I get up to £2010 in total amount?",
+    "scenario": "I am a physically able person with no children. I am not applying together as a couple. I want to know whether I will get up to £2010 in total.",
+    "clarification_steps": [
+      {
+        "question": "Are you a couple applying together?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you a single parent?",
+        "answer": "No"
+      },
+      {
+        "question": "Do you have a disability?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you a couple applying together?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "452",
+    "evidence": [
+      {
+        "follow_up_question": "Are you a single parent?",
+        "follow_up_answer": "No"
+      },
+      {
+        "follow_up_question": "Do you have a disability?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "d78496e9556dd8bf761a575ca078f7eb649ad8e8",
+    "source_ids": [
+      "cb116927e51686250012293ecd8b3af9cf42118b"
+    ],
+    "original_scenario": "I am a physically able person with no children.",
+    "profile_assessment": "The history answer is consistent with the scenario and adds that I am not applying together as a couple."
+  },
+  {
+    "episode_id": "3acc85ddb4bb972c537c0f1b5f7a6fd1d4f76473",
+    "question": "Do I qualify for this loan as a homeowner or renter?",
+    "scenario": "I want to know whether I qualify for this loan as a homeowner or renter. Last year, my hometown experienced vast devastation due to a storm, but our house was fine. I am located in a disaster-declared county, and my residence did not sustain physical damage.",
+    "clarification_steps": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "615",
+    "evidence": [],
+    "tree_id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+    "source_ids": [
+      "3acc85ddb4bb972c537c0f1b5f7a6fd1d4f76473"
+    ],
+    "original_scenario": "Last year, my hometown experience vast devastation due to a storm.  Our house was fine, though.",
+    "profile_assessment": "The reference answers are consistent with the scenario: the area experienced storm devastation, but the residence was not physically damaged."
+  },
+  {
+    "episode_id": "55bd8336d522a8ba4dc7c28e2e81b038e3b0c3c8",
+    "question": "Do I qualify for this loan as a homeowner or renter?",
+    "scenario": "I live in Montgomery County, Texas. Thankfully, my home was not affected when Hurricane Harvey flooded all of Houston. I want to know whether I qualify for this loan as a homeowner or renter.",
+    "clarification_steps": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [],
+    "response": "No",
+    "golden_id": "615",
+    "evidence": [
+      {
+        "follow_up_question": "Are you located in a disaster declared county?",
+        "follow_up_answer": "Yes"
+      },
+      {
+        "follow_up_question": "Did your residence suffer sustained physical damage?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+    "source_ids": [
+      "55bd8336d522a8ba4dc7c28e2e81b038e3b0c3c8"
+    ],
+    "original_scenario": "I live in Montgomery county Texas but thankfully my home was not affected when hurricane Harvey flooded all of Huston.",
+    "profile_assessment": "There are no history answers to conflict with the scenario. Whether I own or rent my home remains unspecified."
+  },
+  {
+    "episode_id": "3fb3895cdd5957abb6725f78588f83261b9e5ec7",
+    "question": "Can I register?",
+    "scenario": "I want to know whether I can register. I have had a PRODA account for quite some time.",
+    "clarification_steps": [
+      {
+        "question": "Do you have a PRODA account?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [],
+    "response": "Yes",
+    "golden_id": "603",
+    "evidence": [
+      {
+        "follow_up_question": "Do you have a PRODA account?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "b7f3ad3adea117069576618fdf19b868d8f836f3",
+    "source_ids": [
+      "3fb3895cdd5957abb6725f78588f83261b9e5ec7"
+    ],
+    "original_scenario": "I have questions about registration. Fortunately, I have had a PRODA account for quite some time now.",
+    "profile_assessment": "The scenario is internally consistent, and there are no history answers to merge."
+  },
+  {
+    "episode_id": "0e6dad871f7d4e473d17974ed28c67f356719375",
+    "question": "Can I get Winter Fuel Payment?",
+    "scenario": "I want to know whether I can get Winter Fuel Payment. I am a resident of Gibraltar and do not live in Cyprus or Greece. I do not have any degrees.",
+    "clarification_steps": [
+      {
+        "question": "Do you live in Cyprus?",
+        "answer": "No"
+      },
+      {
+        "question": "Do you live in Greece?",
+        "answer": "No"
+      },
+      {
+        "question": "Do you live in Gibraltar?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Do you live in Cyprus?",
+        "answer": "No"
+      },
+      {
+        "question": "Do you live in Greece?",
+        "answer": "No"
+      },
+      {
+        "question": "Do you live in Gibraltar?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "No",
+    "golden_id": "496",
+    "evidence": [],
+    "tree_id": "9ae3d25b11bc3a4be81f5884371de3b7c145ad48",
+    "source_ids": [
+      "0e6dad871f7d4e473d17974ed28c67f356719375"
+    ],
+    "original_scenario": "I am a resident of Gibraltar. I do not have any degrees.",
+    "profile_assessment": "The history confirms residence in Gibraltar and adds no conflicting facts."
+  },
+  {
+    "episode_id": "c2f7bffa57b2d6e88e2ec111dd78c89db32ff8da",
+    "question": "Do I need to carry on paying National Insurance?",
+    "scenario": "I am currently abroad and do not plan to return to the UK. I am curious about National Insurance and want to know whether I need to carry on paying it. I would like to claim a State Pension later in my life.",
+    "clarification_steps": [
+      {
+        "question": "Are you currently abroad?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Are you planning to come back to the UK?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you going to claim a state pension later?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you currently abroad?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Are you planning to come back to the UK?",
+        "answer": "No"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "345",
+    "evidence": [
+      {
+        "follow_up_question": "Are you going to claim a state pension later?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "ec94d009cc9028364dcc397f862307f57a4a2b22",
+    "source_ids": [
+      "c2f7bffa57b2d6e88e2ec111dd78c89db32ff8da"
+    ],
+    "original_scenario": "I am curious about National Insurance. I would like to claim a state pension later in my life.",
+    "profile_assessment": "The history answers are mutually consistent and do not contradict the scenario."
+  },
+  {
+    "episode_id": "a6d110d01b62cb309bb9a4b984cdfe26891e0f9e",
+    "question": "Can some of my benefit stop?",
+    "scenario": "I used to work 40 hours a week. I fell and hurt my back, and I haven't returned to work since then. I am not working more hours, but I am earning more money. I want to know whether some of my benefit can stop.",
+    "clarification_steps": [
+      {
+        "question": "Did you go back to work?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you working more hours?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you earning more money?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Did you go back to work?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you working more hours?",
+        "answer": "No"
+      },
+      {
+        "question": "Are you earning more money?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "62",
+    "evidence": [],
+    "tree_id": "ec813889c15da2fd6aa9f5ee98300a45eee98846",
+    "source_ids": [
+      "a6d110d01b62cb309bb9a4b984cdfe26891e0f9e"
+    ],
+    "original_scenario": "I used to work 40 hours a week.  I fell and hurt my back.  Since then, I haven't been back to work.",
+    "profile_assessment": "The answers are consistent with the scenario. Earning more money does not necessarily mean returning to work or working more hours."
+  },
+  {
+    "episode_id": "2fbc273b89731ba7f25f2cad4b2f4947381a42de",
+    "question": "Do I qualify for this loan as a homeowner or renter?",
+    "scenario": "I want to know whether I qualify for this loan as a homeowner or renter. I am not located in a disaster-declared county and have not sustained any physical damage.",
+    "clarification_steps": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "No"
+      },
+      {
+        "question": "Did you sustain physical damage?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "615",
+    "evidence": [
+      {
+        "follow_up_question": "Did you sustain physical damage?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+    "source_ids": [
+      "2fbc273b89731ba7f25f2cad4b2f4947381a42de"
+    ],
+    "original_scenario": "I am not located in a disaster county and haven’t sustained any physical damage.",
+    "profile_assessment": "The history confirms the scenario’s location fact, and there are no contradictions."
+  },
+  {
+    "episode_id": "0f34d55daed4b32088b25f1605729927ca751d9f",
+    "question": "Do I qualify for this loan as a homeowner or renter?",
+    "scenario": "I am located in a disaster-declared country and a disaster-declared county. My residence was unaffected by damage. I want to know whether I qualify for this loan as a homeowner or renter.",
+    "clarification_steps": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "No",
+    "golden_id": "615",
+    "evidence": [
+      {
+        "follow_up_question": "Did your residence suffer sustained physical damage?",
+        "follow_up_answer": "No"
+      }
+    ],
+    "tree_id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+    "source_ids": [
+      "0f34d55daed4b32088b25f1605729927ca751d9f"
+    ],
+    "original_scenario": "I am located in a disaster declared country. My residence was unaffected by damages.",
+    "profile_assessment": "The history adds that I am in a disaster-declared county, which does not contradict the scenario's country-level statement or the lack of damage to my residence."
+  },
+  {
+    "episode_id": "8bc943b2c374beba6468f1739f8c037db0a0987b",
+    "question": "Does the CWVV fit my needs?",
+    "scenario": "I have spina bifida. I have been told that I do not meet the requirements.",
+    "clarification_steps": [
+      {
+        "question": "Do you need reimbursement for medical care related to covered birth defects and conditions associated with a covered birth defect except for Spina Bifida?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [],
+    "response": "Yes",
+    "golden_id": "634",
+    "evidence": [
+      {
+        "follow_up_question": "Do you need reimbursement for medical care related to covered birth defects and conditions associated with a covered birth defect except for Spina Bifida?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "4c651a9d6a04b0b2a571e2ab5ee408ffc51cbb65",
+    "source_ids": [
+      "8bc943b2c374beba6468f1739f8c037db0a0987b"
+    ],
+    "original_scenario": "Yes, I have spina bifida. I have been told that I don't meet the requirements.",
+    "profile_assessment": "The scenario contains no contradictory facts, and there are no history answers to merge."
+  },
+  {
+    "episode_id": "9d72d756c22ef168a60c3732325967c70713f267",
+    "question": "Is this item eligible for the zero rate?",
+    "scenario": "I sell handles for disabled bathrooms. The item is goods for disabled people. It is not medical, veterinary and scientific equipment, and it is not an ambulance. I want to know whether it is eligible for the zero rate.",
+    "clarification_steps": [
+      {
+        "question": "Is the item medical, veterinary and scientific equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item an ambulance?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item goods for disabled people?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Is the item medical, veterinary and scientific equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item an ambulance?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item goods for disabled people?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "586",
+    "evidence": [],
+    "tree_id": "1fd4dc9bc9c71abd49429b9fd3daa9a0ae05c9b8",
+    "source_ids": [
+      "9d72d756c22ef168a60c3732325967c70713f267"
+    ],
+    "original_scenario": "I sell handles for disabled bathrooms.",
+    "profile_assessment": "The reference answers are consistent with each other and with the scenario."
+  },
+  {
+    "episode_id": "5581ea16b931392848af65df822661ac509d4c18",
+    "question": "Is my child eligible for VA-financed health care?",
+    "scenario": "I am a 45-year-old woman and a Vietnam Veteran. I have one child, who has no birth defects. I want to know whether my child is eligible for VA-financed health care.",
+    "clarification_steps": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "Yes"
+      },
+      {
+        "question": "does your child have a birth defect?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you a female Vietnam Veteran?",
+        "answer": "Yes"
+      },
+      {
+        "question": "does your child have a birth defect?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "587",
+    "evidence": [],
+    "tree_id": "95222ed436cbf83e71c65f1021aee2a7e7211313",
+    "source_ids": [
+      "5581ea16b931392848af65df822661ac509d4c18"
+    ],
+    "original_scenario": "I am a 45 year old woman with a single child with no birth defects.",
+    "profile_assessment": "The reference answers agree with the scenario and add that I am a female Vietnam Veteran."
+  },
+  {
+    "episode_id": "81a6b4c5e90d6699cbf4debe666c53cdfba6948f",
+    "question": "Will I be told to pay back the overpaid money?",
+    "scenario": "I was recently overpaid by the government and want to know whether I will be told to pay back the overpaid money. I don't believe in doing the right thing, and I have definitely committed fraud numerous times in my life.",
+    "clarification_steps": [
+      {
+        "question": "Have you committed or attempted fraud?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Have you committed or attempted fraud?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "382",
+    "evidence": [],
+    "tree_id": "c7ecbe60b48514bfffe7dafa2f8179f24c0bcaac",
+    "source_ids": [
+      "81a6b4c5e90d6699cbf4debe666c53cdfba6948f"
+    ],
+    "original_scenario": "I wa recently overpaid by the government. I don't believe in doing the right thing, so I've definitely committed fraud numerous times in my life.",
+    "profile_assessment": "The history confirms having committed or attempted fraud, which is consistent with the scenario's assertion of repeated fraud."
+  },
+  {
+    "episode_id": "156884a6abe2f4545f41ce00d2b383d9468d1d6c",
+    "question": "Can I get Additional State Pension?",
+    "scenario": "I want to know whether I can get Additional State Pension. I'm trying to get my bereavement allowance. My wife died, and we had been married since 1952. I have not yet applied for sponsorship.",
+    "clarification_steps": [
+      {
+        "question": "Are you a woman born before 6 April 1953?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [],
+    "response": "Yes",
+    "golden_id": "622",
+    "evidence": [
+      {
+        "follow_up_question": "Are you a woman born before 6 April 1953?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "879f8f07a2a479b1bc61760b2f62b73a973f52f4",
+    "source_ids": [
+      "156884a6abe2f4545f41ce00d2b383d9468d1d6c"
+    ],
+    "original_scenario": "I'm trying to get my bereavement allowance.  My wife died.  We were married since 1952.  I've yet to apply for sponsorship though.",
+    "profile_assessment": "There are no history answers, and the scenario contains no explicit contradictions."
+  },
+  {
+    "episode_id": "9c55ee5582b7dc2048ce7dcf7a24c39bc2a61de4",
+    "question": "Can I consume retail marijuana here?",
+    "scenario": "I'm in a pharmacy right now. This store isn't licensed to sell marijuana, and I'm not on the licensed premises of a retail marijuana establishment.",
+    "clarification_steps": [
+      {
+        "question": "Are you on the licensed premises of a retail marijuana establishment?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you on the licensed premises of a retail marijuana establishment?",
+        "answer": "No"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "630",
+    "evidence": [],
+    "tree_id": "0e6ccca5019241fbcc5aa1154498afb00c685e04",
+    "source_ids": [
+      "9c55ee5582b7dc2048ce7dcf7a24c39bc2a61de4"
+    ],
+    "original_scenario": "I'm in a pharmacy right now.  This store isn't licensed to sell marijuana though.",
+    "profile_assessment": "The history answer is consistent with the scenario's description of the pharmacy as unlicensed to sell marijuana."
+  },
+  {
+    "episode_id": "c77e74adfa2927564c4c3211bad6f60dc3e29c29",
+    "question": "Do I qualify for this loan as a homeowner or renter?",
+    "scenario": "I want to know whether I qualify for this loan as a homeowner or renter. I live on the coast in a county that was declared a disaster area after recent horrible tropical weather. My home was spared and my residence did not sustain physical damage. I have not yet reached pension age.",
+    "clarification_steps": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you located in a disaster declared county?",
+        "answer": "Yes"
+      },
+      {
+        "question": "Did your residence suffer sustained physical damage?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "615",
+    "evidence": [],
+    "tree_id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+    "source_ids": [
+      "c77e74adfa2927564c4c3211bad6f60dc3e29c29"
+    ],
+    "original_scenario": "I live on the coast.  We recently had horrible tropical weather.  My county was issued a declaration of disaster, but fortunately, my home was spared.  I haven't yet reached the right age for pension.",
+    "profile_assessment": "The answers confirm the disaster declaration and absence of physical damage, consistent with the scenario."
+  },
+  {
+    "episode_id": "d3bbe76b9cd01536a26f414bb3b8081ffc6ee152",
+    "question": "Is our institution eligible?",
+    "scenario": "I want to know whether our institution is eligible. Our institution is not an accredited 1994 Land-Grant institution.",
+    "clarification_steps": [
+      {
+        "question": "Are you an accredited 1994 Land-Grant institution?",
+        "answer": "No"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are you an accredited 1994 Land-Grant institution?",
+        "answer": "No"
+      }
+    ],
+    "response": "No",
+    "golden_id": "509",
+    "evidence": [],
+    "tree_id": "debdbd2986f07a1e640edc30056c9b660908ac3c",
+    "source_ids": [
+      "d3bbe76b9cd01536a26f414bb3b8081ffc6ee152"
+    ],
+    "original_scenario": "I am not an accredited 1994 land grant Institution.",
+    "profile_assessment": "The scenario and reference answer agree that the institution is not an accredited 1994 Land-Grant institution."
+  },
+  {
+    "episode_id": "16ab150bbad2d3a833ccfaf57f42a01498a8fbf5",
+    "question": "Can I export products made from this animal according to special rules?",
+    "scenario": "I want to know whether I can export products made from this animal according to special rules. If the products are family heirlooms or valuable artworks, they are for scientific research.",
+    "clarification_steps": [
+      {
+        "question": "Are they for scientific research, if they’re family heirlooms or valuable artworks?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Are they for scientific research, if they’re family heirlooms or valuable artworks?",
+        "answer": "Yes"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "607",
+    "evidence": [],
+    "tree_id": "77077a4e431ff3a0219f3eaac60660db147155ef",
+    "source_ids": [
+      "16ab150bbad2d3a833ccfaf57f42a01498a8fbf5"
+    ],
+    "original_scenario": "",
+    "profile_assessment": "There are no conflicting facts. The affirmative answer preserves the conditional wording without establishing that the products are heirlooms or artworks."
+  },
+  {
+    "episode_id": "372aa213fc4c887d4dec9ae6c0f29790e59c5c76",
+    "question": "Is this item eligible for the zero rate?",
+    "scenario": "I want to know whether my item, a blind person's stick, is eligible for the zero rate. The item is not medical, veterinary and scientific equipment, and it is not an ambulance.",
+    "clarification_steps": [
+      {
+        "question": "Is the item medical, veterinary and scientific equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item an ambulance?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item goods for disabled people?",
+        "answer": "Yes"
+      }
+    ],
+    "reference_history": [
+      {
+        "question": "Is the item medical, veterinary and scientific equipment?",
+        "answer": "No"
+      },
+      {
+        "question": "Is the item an ambulance?",
+        "answer": "No"
+      }
+    ],
+    "response": "Yes",
+    "golden_id": "586",
+    "evidence": [
+      {
+        "follow_up_question": "Is the item goods for disabled people?",
+        "follow_up_answer": "Yes"
+      }
+    ],
+    "tree_id": "1fd4dc9bc9c71abd49429b9fd3daa9a0ae05c9b8",
+    "source_ids": [
+      "372aa213fc4c887d4dec9ae6c0f29790e59c5c76"
+    ],
+    "original_scenario": "I am curious about item eligibility. The item is a blind person's stick",
+    "profile_assessment": "The scenario and reference answers contain no explicit contradictions."
+  }
+]

@@ -12,6 +12,24 @@ def write_csv(path,rows):
     if not rows:return
     with path.open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+def validate_user_reply_protocols(runs):
+    # Missing protocol is the original three-value format, not the current default.
+    protocols = {name: m.get('user_reply_protocol') or 'legacy_yes_no_unknown'
+                 for name, m, _, _ in runs}
+    if len(set(protocols.values())) > 1:
+        details = '\n'.join(f'  {name}: {protocol}' for name, protocol in protocols.items())
+        raise ValueError(
+            'Unmatched user_reply_protocol; input runs use different user simulators:\n'
+            + details + '\nSelect runs generated with the same reply protocol. '
+            'Legacy Yes/No/Unknown results must be rerun for text replies in a new output directory; '
+            'changing manifest labels or directory names does not convert recorded conversations.')
+    for name, manifest, records, _ in runs:
+        expected = manifest.get('user_reply_protocol')
+        for episode_id, record in records.items():
+            if record.get('user_reply_protocol') != expected:
+                raise ValueError(f'user_reply_protocol differs between manifest and episode '
+                                 f'{episode_id} in {name}')
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--runs',type=Path,nargs='+',required=True)
@@ -25,6 +43,7 @@ def main():
         if len(rs)!=m['limit']:raise ValueError(f'Incomplete run: {folder}')
         for f in (pred,manifest,diag):sources[str(f.resolve())]=digest(f)
         runs.append((folder.name,m,rs,load(diag)))
+    validate_user_reply_protocols(runs)
     _,base,cohort,_=runs[0]
     for name,m,rs,_ in runs:
         for key in ['episodes_sha256','corpus_sha256','initialization_sha256','model','ksc_model','user_model','max_turns']:

@@ -1,0 +1,18 @@
+{
+  "sources_sha256": {
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_kstate/predictions.json": "0d325377b082d2dc96ce00d95759f24825c610de3a413aa337d1c4dbe7d3e9f7",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_kstate/manifest.json": "109f2a35fb7e37fb94b7376a3ac34479fad6a73ba84fa75ae4281f6bdca42074",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_kstate/diagnostics.json": "e1280d168b66dc9e3f98edd7e0367ef80bb3c2f91657cc5d5f30bd4d810f4534",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_contentonly/predictions.json": "ed274fdab373f3228d7e29594167673752320f76748c5c4779b1038964cfbe65",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_contentonly/manifest.json": "f1667d01384db7eb09cf286baf0cd6508de9092b454dc281899423d40c79504f",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_contentonly/diagnostics.json": "50ac68d50533b77b930c8c51df1158f93981acf4a7b44f04b775bcc3006c765b",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_productagent/predictions.json": "5ffaa04585984477df39a52b584394a379c6982884118268013153948e8ab840",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_productagent/manifest.json": "df958b9df09dd715c3b6cfff3e07efa584c565e5907ca3f4f021affeac6ab9e3",
+    "/share/home/zzf/HUAWEI/artifacts/test_mb_Llama-3.1-8B-Instruct_productagent/diagnostics.json": "c1fb4a79bd4e994f655faf1b631e50c3c1bf654f70c933e3b88f12fa6c5fde8c"
+  },
+  "script_sha256": "8ca26a8f062d70846c63dd6336c258d28f3becd3d6fa4ce55f294f0e1a07c43d",
+  "carry_forward": "final observed pool and candidate set retained after stopping",
+  "success_curve": "observed trajectory, not rerun budget experiment",
+  "token_scope": "assistant only; initialization and simulator excluded; usage includes reasoning when provider includes it",
+  "currency_cost": "not estimated"
+}

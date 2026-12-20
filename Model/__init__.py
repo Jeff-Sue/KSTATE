@@ -15,6 +15,7 @@ class Config:
     api_workers: int = 8
     local_models: dict = field(default_factory=lambda: {
         'Qwen3-8B': '/share/home/jiahui/Models/Qwen3-8B/Qwen/Qwen3-8B'})
+    local_empty_think_models: list[str] = field(default_factory=list)
     local_max_new_tokens: int = 8192
     local_batch_size: int = 2
     temperature: float = 0.7
@@ -256,7 +257,16 @@ class LocalModel(CallMetadata):
                     texts = [tokenizer.apply_chat_template(messages(prompt, item), tokenize=False,
                              add_generation_prompt=True, enable_thinking=False)
                              for item in inputs[start:start+size]]
-                    tokens = tokenizer(texts, padding=True, return_tensors='pt').to(network.device)
+                    if selected in c.local_empty_think_models:
+                        texts = [
+                            text + "<think>\n\n</think>\n\n"
+                            if text.endswith("<|im_start|>assistant\n") else text
+                            for text in texts
+                        ]
+                        tokens = tokenizer(texts, padding=True, add_special_tokens=False,
+                                           return_tensors='pt').to(network.device)
+                    else:
+                        tokens = tokenizer(texts, padding=True, return_tensors='pt').to(network.device)
                     generated = network.generate(**tokens, max_new_tokens=c.local_max_new_tokens,
                         do_sample=True, temperature=c.temperature, top_p=c.top_p, top_k=c.top_k,
                         pad_token_id=tokenizer.pad_token_id)

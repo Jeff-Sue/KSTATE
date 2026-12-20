@@ -1,0 +1,7 @@
+{
+  "base_url": "https://api.shubiaobiao.cn/v1",
+  "api_key": "sk-vaum3b2Mnk9OvdPRF879Dd0622C4464183E90e051fC63a58",
+  "model": "gpt-4o-mini",
+  "api_workers": 8,
+  "timeout": 300
+}
